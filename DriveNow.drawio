@@ -5599,11 +5599,212 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="eWjV3bSKlOkG1R26Didj" name="Page-34">
+  <diagram id="eWjV3bSKlOkG1R26Didj" name="4-Business-Rules">
     <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#1E2A47;" value="Part D — Business Rules Beyond Constraints" vertex="1">
+          <mxGeometry height="34" width="1270" x="160" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-3" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontColor=#555555;" value="Each rule below cannot be written with PK, FK, NOT NULL, UNIQUE, CHECK or DEFAULT alone, because it needs other rows, other tables, an aggregate, or the old value of a column." vertex="1">
+          <mxGeometry height="24" width="1270" x="160" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="#" vertex="1">
+          <mxGeometry height="28" width="40" x="160" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="SRS section" vertex="1">
+          <mxGeometry height="28" width="90" x="200" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="Business rule" vertex="1">
+          <mxGeometry height="28" width="290" x="290" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="Why constraints are not enough" vertex="1">
+          <mxGeometry height="28" width="340" x="580" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="How to enforce it" vertex="1">
+          <mxGeometry height="28" width="510" x="920" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="1" vertex="1">
+          <mxGeometry height="78" width="40" x="160" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.7" vertex="1">
+          <mxGeometry height="78" width="90" x="200" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="A blacklisted customer cannot book again." vertex="1">
+          <mxGeometry height="78" width="290" x="290" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="The check must look into the BLACKLIST_ENTRY table when a row is inserted into RESERVATION or RENTAL. A CHECK sees only its own row and an FK can only say “must exist”, not “must NOT exist”." vertex="1">
+          <mxGeometry height="78" width="340" x="580" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="TRIGGER on RESERVATION and RENTAL (AFTER INSERT): if the customer has an active blacklist entry, raise an error and roll back. The booking screen also checks it first (application logic)." vertex="1">
+          <mxGeometry height="78" width="510" x="920" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="2" vertex="1">
+          <mxGeometry height="62" width="40" x="160" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.7" vertex="1">
+          <mxGeometry height="62" width="90" x="200" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Only a branch manager can blacklist a customer." vertex="1">
+          <mxGeometry height="62" width="290" x="290" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="The FK DecidedBy only proves the employee exists, not that he/she is a branch manager (that fact lives in BRANCH / MANAGES)." vertex="1">
+          <mxGeometry height="62" width="340" x="580" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="TRIGGER on BLACKLIST_ENTRY (AFTER INSERT): reject if DecidedBy is not the manager of any branch. Alternatively a stored procedure sp_BlacklistCustomer that checks the role." vertex="1">
+          <mxGeometry height="62" width="510" x="920" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="3" vertex="1">
+          <mxGeometry height="78" width="40" x="160" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.9" vertex="1">
+          <mxGeometry height="78" width="90" x="200" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="A promo code can be used only inside its validity period and only up to its maximum number of uses." vertex="1">
+          <mxGeometry height="78" width="290" x="290" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="The number of uses is a COUNT over many RESERVATION rows, and the dates to compare are in another table (PROMO_CODE)." vertex="1">
+          <mxGeometry height="78" width="340" x="580" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="STORED PROCEDURE sp_CreateReservation: inside a SERIALIZABLE transaction check CountUses &amp;lt; MaxUses and reservation date between StartDate and EndDate, then insert. A backup TRIGGER on RESERVATION does the same. Uses per code are shown by a view." vertex="1">
+          <mxGeometry height="78" width="510" x="920" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="4" vertex="1">
+          <mxGeometry height="78" width="40" x="160" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.3 / 8" vertex="1">
+          <mxGeometry height="78" width="90" x="200" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Old rates must never be overwritten, and two rate periods of the same category must never overlap. Same for extras and insurance prices." vertex="1">
+          <mxGeometry height="78" width="290" x="290" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="An overlap compares a new row with other rows of the same table, and “never overwritten” is about forbidding UPDATE/DELETE. CHECK, UNIQUE and PK cannot do either." vertex="1">
+          <mxGeometry height="78" width="340" x="580" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="TRIGGER INSTEAD OF UPDATE/DELETE on CATEGORY_RATE rejects changes to old rows. TRIGGER AFTER INSERT rejects overlapping periods. STORED PROCEDURE sp_ChangeRate closes the open rate (EndDate = new StartDate − 1) and inserts the new one." vertex="1">
+          <mxGeometry height="78" width="510" x="920" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="5" vertex="1">
+          <mxGeometry height="78" width="40" x="160" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.3 / O-3" vertex="1">
+          <mxGeometry height="78" width="90" x="200" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Every change of a vehicle status must be traced: who did it and when." vertex="1">
+          <mxGeometry height="78" width="290" x="290" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="A DEFAULT or CHECK cannot write to another table and does not know which employee is logged in." vertex="1">
+          <mxGeometry height="78" width="340" x="580" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="TRIGGER AFTER UPDATE on VEHICLE: when Status changes, insert into VEHICLE_STATUS_LOG (old, new, current time, employee). The application stores the logged-in EmployeeID in SESSION_CONTEXT at login; direct status updates are allowed only through a stored procedure." vertex="1">
+          <mxGeometry height="78" width="510" x="920" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="6" vertex="1">
+          <mxGeometry height="78" width="40" x="160" y="516" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.6" vertex="1">
+          <mxGeometry height="78" width="90" x="200" y="516" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="A transfer must start from the branch where the vehicle really is, and its odometer cannot be lower than the last known reading." vertex="1">
+          <mxGeometry height="78" width="290" x="290" y="516" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="CK: FromBranch &amp;lt;&amp;gt; ToBranch is a simple CHECK, but the vehicle’s real location is the ToBranch of its latest transfer (or its home branch). That needs a query over other rows." vertex="1">
+          <mxGeometry height="78" width="340" x="580" y="516" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="STORED PROCEDURE sp_TransferVehicle: find the current branch, compare it to FromBranch, check the odometer against the last reading, then insert the transfer and update the vehicle odometer. TRIGGER AFTER INSERT on TRANSFER as a safety net." vertex="1">
+          <mxGeometry height="78" width="510" x="920" y="516" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7" vertex="1">
+          <mxGeometry height="78" width="40" x="160" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.10" vertex="1">
+          <mxGeometry height="78" width="90" x="200" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Points must never disappear, a customer cannot redeem more points than the balance, and the tier is never typed by hand." vertex="1">
+          <mxGeometry height="78" width="290" x="290" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="The balance is a SUM over many LOYALTY_TRANSACTION rows and the tier depends on that balance. A CHECK cannot aggregate other rows." vertex="1">
+          <mxGeometry height="78" width="340" x="580" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="STORED PROCEDURE sp_RedeemPoints checks balance &amp;gt;= requested points inside a transaction. TRIGGER INSTEAD OF UPDATE/DELETE on LOYALTY_TRANSACTION blocks changes. Balance and tier come from a VIEW or function (Silver &amp;lt; 1000, Gold 1000–4999, Platinum &amp;gt;= 5000), never from a stored column." vertex="1">
+          <mxGeometry height="78" width="510" x="920" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="8" vertex="1">
+          <mxGeometry height="78" width="40" x="160" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.12" vertex="1">
+          <mxGeometry height="78" width="90" x="200" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="A vehicle can be handed out only if its status is Available, it has no overlapping rental, and its category matches the reserved category." vertex="1">
+          <mxGeometry height="78" width="290" x="290" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="It compares the new rental with the vehicle’s status and with other rentals’ date ranges, and with the vehicle’s model/category in other tables." vertex="1">
+          <mxGeometry height="78" width="340" x="580" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="STORED PROCEDURE sp_CheckOut (one transaction with UPDLOCK on the vehicle row): check status = ‘Available’, check no overlapping rental, check category, insert the rental and set status = ‘Rented’ (this update is logged by rule 5)." vertex="1">
+          <mxGeometry height="78" width="510" x="920" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="9" vertex="1">
+          <mxGeometry height="78" width="40" x="160" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.12" vertex="1">
+          <mxGeometry height="78" width="90" x="200" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="A corporate rental must name a main driver who belongs to the same company as the customer; an individual rental has no authorized driver." vertex="1">
+          <mxGeometry height="78" width="290" x="290" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="It depends on the customer type stored in CUSTOMER / CORPORATE. A CHECK on RENTAL cannot see other tables; the composite FK only checks that the driver exists." vertex="1">
+          <mxGeometry height="78" width="340" x="580" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="TRIGGER on RENTAL (AFTER INSERT/UPDATE): if the customer is corporate, (CorporateNo, DriverNo) must exist in AUTHORIZED_DRIVER with CorporateNo = CustomerNo; if the customer is individual, the driver columns must be NULL." vertex="1">
+          <mxGeometry height="78" width="510" x="920" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="10" vertex="1">
+          <mxGeometry height="78" width="40" x="160" y="828" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.12" vertex="1">
+          <mxGeometry height="78" width="90" x="200" y="828" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="An extension must start when the rental it continues ends, for the same customer, and the chain can never form a loop." vertex="1">
+          <mxGeometry height="78" width="290" x="290" y="828" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="It compares two different rows of the same table (the extension and the original) and follows a chain of rows; CHECK works on one row only." vertex="1">
+          <mxGeometry height="78" width="340" x="580" y="828" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="TRIGGER on RENTAL (AFTER INSERT): ExtendsRentalNo must reference a rental of the same customer, PickupDT = that rental’s expected return, and a recursive query on the chain finds no cycle. UNIQUE on ExtendsRentalNo already allows only one direct extension." vertex="1">
+          <mxGeometry height="78" width="510" x="920" y="828" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="11" vertex="1">
+          <mxGeometry height="62" width="40" x="160" y="906" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.2" vertex="1">
+          <mxGeometry height="62" width="90" x="200" y="906" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="An employee can retake a course only after failing it, and every attempt gets the next AttemptNo." vertex="1">
+          <mxGeometry height="62" width="290" x="290" y="906" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="A new enrollment row depends on the result of the previous rows of the same employee and course." vertex="1">
+          <mxGeometry height="62" width="340" x="580" y="906" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="TRIGGER on ENROLLMENT (AFTER INSERT): reject if an earlier attempt is Pass or still unfinished. AttemptNo = MAX + 1 is generated by stored procedure sp_EnrollEmployee." vertex="1">
+          <mxGeometry height="62" width="510" x="920" y="906" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="12" vertex="1">
+          <mxGeometry height="62" width="40" x="160" y="968" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.11" vertex="1">
+          <mxGeometry height="62" width="90" x="200" y="968" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="A reservation can become No-Show only from Confirmed, and Completed only after its rental exists." vertex="1">
+          <mxGeometry height="62" width="290" x="290" y="968" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="The rule is about the order of status values (old value → new value) and about the existence of a RENTAL row; CHECK sees only the new value." vertex="1">
+          <mxGeometry height="62" width="340" x="580" y="968" as="geometry" />
+        </mxCell>
+        <mxCell id="gwjnJpJ8eZIw3gBuq1qt-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="TRIGGER AFTER UPDATE on RESERVATION comparing inserted/deleted values and checking the RENTAL table; the application shows only the allowed next statuses." vertex="1">
+          <mxGeometry height="62" width="510" x="920" y="968" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
