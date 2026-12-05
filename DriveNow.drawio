@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="32">
+<mxfile host="app.diagrams.net" pages="34">
   <diagram id="CQSrkowgbSQP3pY1WjhC" name="ERD_1_Branches">
     <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -4826,6 +4826,784 @@
             </Array>
           </mxGeometry>
         </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ujhhDWIPdi8V8HEjn4Uy" name="3-Questions-Assumptions">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#1E2A47;" value="Part C — Questions, Assumptions &amp;amp; Contradictions" vertex="1">
+          <mxGeometry height="34" width="1270" x="20" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-3" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#2F5597;" value="List 1 — Questions (every question I had while reading the SRS)" vertex="1">
+          <mxGeometry height="28" width="1270" x="20" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="#" vertex="1">
+          <mxGeometry height="28" width="50" x="20" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="SRS section" vertex="1">
+          <mxGeometry height="28" width="100" x="70" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="Question" vertex="1">
+          <mxGeometry height="28" width="1120" x="170" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="1" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Who is the “regional director” and where is he/she stored? Is the temporary manager recorded as the branch manager, and for how long?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="2" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="196" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="196" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Do we keep the history of previous managers of a branch, or only the current manager and the date he/she took over?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="196" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="3" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Do branch phone numbers need a label (main line, after-hours returns)? Is there a maximum number of phones per branch?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="4" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Are opening hours the same every day of the week, or can they differ per day? How is a 24-hour airport branch stored?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="5" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="How is “senior management” identified in the data — only by having no supervisor?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="6" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Can an agent’s commission change over time, and do we need the history of the old values?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Do other staff (accountants, drivers, cleaners) need a job title, or is the type “Other” enough?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="8" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.2" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="What is the pass mark (for example 50 out of 100), or does HR enter Pass/Fail manually? Is there a maximum number of attempts?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="9" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.2" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Must the system force every employee to enroll in the mandatory courses, or is “mandatory” only a flag on the course?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="10" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.3" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Can the current daily rate of a category have an open end date? Can two rates overlap for the same category?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="11" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.3" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="The COO says some luxury cars have their own price: is that price also time-based (with history) or one fixed value per vehicle?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="12" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.3" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="What are the allowed values of transmission type (Manual / Automatic / other)? The SRS lists values only for fuel type." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="13" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.3" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Should the database store the vehicle’s current branch, or is it derived from the last transfer?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="14" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="556" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.4" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="556" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Is the stock of extras limited per branch (for example only 5 child seats)? Is the charge = daily charge × quantity × days?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="556" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="15" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.5" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Can a GPS device be moved to another vehicle later? Do we need the installation history?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="16" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="616" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.6" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="616" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Who arranges/approves a transfer (Fleet Manager) — must this employee be stored too? Does a transfer change the vehicle’s home branch?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="616" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="17" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="646" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.7" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="646" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Can a foreign customer living in Egypt have both a national ID and a passport? Which one is mandatory?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="646" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="18" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="676" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.7" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="676" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Can a customer be removed from the blacklist later? Can the same customer be blacklisted more than once?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="676" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="19" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="706" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.7 / 8" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="706" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Corporate drivers who are also individual customers (Rana Adel): should the database link the authorized driver to the individual customer, or keep two unrelated records?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="706" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="20" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="736" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.8" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="736" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Is there a corporate contract entity (contract number, signing date), or is the contract only the list of discounts per category?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="736" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="21" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="766" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.8 / 7.9" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="766" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Can a corporate discount and a promo code be used together on the same reservation or rental?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="766" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-70" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="22" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="796" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.9" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="796" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Is a promo code valid for all categories or can it be restricted? Can walk-in rentals (no reservation) use a promo code?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="796" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-73" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="23" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="826" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.10" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="826" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="How many points are earned per rental (formula)? Do points expire? Can a customer redeem more points than the balance?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="826" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-76" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="24" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="856" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.11" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="856" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-78" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Do we need to store which employee created the reservation and the booking channel (phone / branch / website)?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="856" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-79" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="25" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="886" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.12" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="886" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-81" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Are additional drivers registered persons with license details, or only a name and a fee on the rental?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="886" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="26" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="916" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-83" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.12" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="916" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-84" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="How is the late fee calculated: typed by the agent or computed from late hours and the daily rate?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="916" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-85" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="27" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="946" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-86" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.12" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="946" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-87" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Can an extension use a different vehicle from the original rental? What is the pickup time of the extension?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="946" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-88" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="28" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="976" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-89" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.13" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="976" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-90" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Are insurance packages chosen at reservation time or only at rental time?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="976" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-91" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="29" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1006" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-92" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.14" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1006" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-93" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Can a traffic violation stay unmatched (no rental yet), or does it always belong to exactly one rental?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1006" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-94" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="30" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1036" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-95" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.15" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1036" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-96" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Does the job card total cost include labour, or only parts? Is there an hourly rate for mechanics?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1036" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-97" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="31" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1066" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-98" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.15" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1066" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-99" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Does the supplier price list keep history, or only the current price and lead time per part?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1066" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-100" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="32" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1096" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-101" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.16 / 8" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1096" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-102" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Corporate customers get one monthly invoice but the SRS gives no invoice attributes: is an INVOICE entity expected? Are refunds (Finance, Section 6) part of payments?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1096" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-103" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="33" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1126" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-104" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.16" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1126" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-105" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Is the list of payment types fixed (Deposit, Final, Damage, Late fee, Fine)? Can one payment cover more than one thing?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1126" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-106" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="34" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1156" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-107" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="5 (O-3)" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1156" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-108" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Which events other than vehicle status changes must be audited (rate changes, blacklisting, transfers)?" vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1156" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-109" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#2F5597;" value="List 2 — Assumptions (every assumption made in my design)" vertex="1">
+          <mxGeometry height="28" width="1270" x="20" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-110" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="#" vertex="1">
+          <mxGeometry height="28" width="50" x="20" y="1244" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-111" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="SRS section" vertex="1">
+          <mxGeometry height="28" width="100" x="70" y="1244" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-112" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="Assumption" vertex="1">
+          <mxGeometry height="28" width="1120" x="170" y="1244" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-113" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="1" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="1272" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-114" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="1272" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-115" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="EMPLOYEE has one attribute EmployeeType (Agent / Mechanic / Other) instead of subtype entities. This also guarantees that a person cannot be both an agent and a mechanic. Commission (agent) and Specialization / CertLevel (mechanic) are NULL for other types." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="1272" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-116" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="2" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="1318" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-117" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="1318" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-118" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="MANAGES is a 1:1 relationship between EMPLOYEE and BRANCH with attribute ManagerSince. Branch participation is total; employee participation is partial. Only the current manager is stored." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="1318" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-119" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="3" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1364" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-120" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1364" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-121" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="The regional director acting as a temporary manager is stored as the branch manager in MANAGES with a new ManagerSince date (no separate entity)." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1364" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-122" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="4" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="1394" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-123" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="1394" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-124" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Composite attributes: employee Name (First, Middle, Last), branch Address (Street, City, Governorate). Multivalued: branch phones, customer phones. Key attributes: EmployeeID, BranchCode." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="1394" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-125" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="5" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-126" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-127" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="SUPERVISES is a recursive 1:N relationship on EMPLOYEE (roles: Supervisor 1 / Subordinate N). SupervisorID is NULL for senior management. NationalID is 14 digits and UNIQUE; email is UNIQUE." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-128" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="6" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1486" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-129" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1486" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-130" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Branch hours are TIME values. For 24-hour airport branches an Is24Hours flag = 1 and opening/closing times are NULL." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1486" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-131" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1516" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-132" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.1" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1516" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-133" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Hire date minus date of birth must be at least 21 years; commission is between 0 and 15%; certification level is between 1 and 5." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1516" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-134" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="8" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="1546" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-135" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.2" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="1546" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-136" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="ENROLLMENT is the M:N relationship between EMPLOYEE and COURSE with key (EmployeeID, CourseCode, AttemptNo) so every attempt is kept. FinishDate and Score are NULL until the attempt is finished. Score is 0–100." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="1546" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-137" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="9" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1592" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-138" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.2" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1592" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-139" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="COURSE has an IsMandatory flag. No pass mark is assumed: the Result (Pass / Fail) is stored as given by HR." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1592" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-140" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="10" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="1622" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-141" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.3" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="1622" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-142" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="CATEGORY (Economy, Compact, SUV, Luxury, Van) has a rate history table CATEGORY_RATE with key (CategoryID, StartDate); EndDate is NULL for the current rate; rate &amp;gt; 0. Old rows are never updated." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="1622" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-143" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="11" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1668" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-144" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.3" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1668" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-145" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="CAR_MODEL is a separate entity (manufacturer, name, year, seats, transmission, fuel). Each model belongs to one category; VEHICLE references its model." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1668" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-146" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="12" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1698" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-147" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.3" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1698" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-148" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="A vehicle with its own price has rows in VEHICLE_RATE (VehicleID, StartDate). If none exists the category rate applies. Transmission values assumed: Manual | Automatic." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1698" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-149" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="13" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="1728" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-150" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.3" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="1728" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-151" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="The vehicle stores HomeBranch only. Its current branch is derived from the last transfer. Status default is ‘Available’ and must be one of the four listed values; VIN and PlateNo are UNIQUE." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="1728" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-152" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="14" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1774" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-153" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="5 / 7.3" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1774" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-154" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="VEHICLE_STATUS_LOG (VehicleID, ChangeDT, OldStatus, NewStatus, ChangedBy employee) is added to support objective O-3 and the COO’s status-trace requirement." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1774" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-155" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="15" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1804" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-156" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.4" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1804" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-157" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="RENTAL_EXTRA is the M:N relationship between RENTAL and EXTRA with attributes Quantity and ChargePerDay (price at rental time)." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1804" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-158" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="16" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1834" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-159" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.5" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1834" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-160" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="GPS_DEVICE – VEHICLE is 1:1 with partial participation on both sides. The FK VehicleID is in GPS_DEVICE (UNIQUE, NULL while in the warehouse) with InstallDate." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1834" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-161" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="17" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="1864" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-162" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.6" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="1864" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-163" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="TRANSFER is a separate entity (history): vehicle, from branch, to branch, date/time, odometer, driver (employee). CK: FromBranch &amp;lt;&amp;gt; ToBranch. A transfer does not change the home branch." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="1864" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-164" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="18" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="1910" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-165" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.7" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="1910" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-166" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="CUSTOMER is a total, disjoint specialization into INDIVIDUAL and CORPORATE. Individual: exactly one of NationalID / PassportNo is filled. Common attributes: CustomerNo, Email, Address, RegistrationDate, phones (multivalued)." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="1910" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-167" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="19" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1956" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-168" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.7" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1956" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-169" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="AUTHORIZED_DRIVER is a weak entity of CORPORATE with partial key DriverNo (Driver 1, 2, …). It is not linked to INDIVIDUAL customers (see question 19)." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1956" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-170" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="20" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="1986" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-171" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.7" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="1986" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-172" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="BLACKLIST_ENTRY (CustomerNo, BlacklistDate, Reason, DecidedBy manager) keeps the history; a customer is blocked while he/she has an active entry." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="1986" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-173" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="21" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="2016" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-174" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.8" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="2016" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-175" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="The corporate contract is represented only by CORPORATE_DISCOUNT (CorporateNo, CategoryID, StartDate) with Percent between 0 and 50 and EndDate." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="2016" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-176" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="22" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2046" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-177" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.9" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="2046" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-178" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="PROMO_CODE has Code, Percent (0–100), StartDate, EndDate, MaxUses. Number of uses is derived by counting reservations, not stored. A reservation has at most one promo code (NULL allowed)." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="2046" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-179" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="23" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2092" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-180" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.10" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="2092" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-181" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="LOYALTY_TRANSACTION (TransID, CustomerNo, Date, Type Earned|Redeemed, Points &amp;gt; 0, RentalNo NULL). Points balance and tier are derived, never stored. Only individual customers participate." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="2092" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-182" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="24" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2138" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-183" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.11" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="2138" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-184" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="RESERVATION references a category (not a vehicle), the customer, and pickup/return branches. Status default ‘Pending’ with values Pending | Confirmed | Cancelled | Completed | No-Show. Channel (Phone | Branch | Website) is stored." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="2138" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-185" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="25" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2184" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-186" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.12" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="2184" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-187" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="RENTAL – RESERVATION is 1:1 (a reservation becomes at most one rental; walk-ins have ReservationNo NULL, UNIQUE). EXTENDS is a recursive 1:1 on RENTAL (roles: Original / Extension) with ExtendsRentalNo UNIQUE, NULL." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="2184" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-188" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="26" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2230" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-189" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.12" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="2230" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-190" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="HandoverAgent is NOT NULL; ReceivedByAgent, actual return time and return odometer/fuel are NULL until the car is returned. Fuel level is 0–100; return odometer &amp;gt;= pickup odometer; return time &amp;gt; pickup time." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="2230" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-191" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="27" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2276" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-192" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.12" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="2276" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-193" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="ADDITIONAL_DRIVER is a weak entity of RENTAL (partial key DriverNo, name, license no., DailyFee). The corporate main driver is a composite FK (CorporateNo, DriverNo) to AUTHORIZED_DRIVER, NULL for individuals. LateFee is stored, default 0." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="2276" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-194" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="28" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="2322" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-195" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.13" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="2322" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-196" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="RENTAL_INSURANCE is the M:N relationship between RENTAL and INSURANCE_PACKAGE with attribute PricePerDay (price at rental time); a rental may have none." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="2322" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-197" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="29" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2352" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-198" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.14" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="2352" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-199" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="DAMAGE_REPORT is a weak entity of RENTAL with partial key ReportNo (1, 2, 3…). Severity is minor | moderate | severe. Photos are a multivalued attribute (PhotoURL) mapped to DAMAGE_PHOTO." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="2352" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-200" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="30" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="2398" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-201" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.14" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="2398" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-202" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="VIOLATION: ViolationNo is UNIQUE and RentalNo is NOT NULL (violation is entered when it is matched to a rental). FEEDBACK is 1:1 optional with RENTAL, rating 1–5." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="2398" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-203" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="31" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2428" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-204" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.15" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="2428" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-205" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="JOB_CARD has DamageReportID (UNIQUE, NULL). JOB_MECHANIC (M:N) stores HoursWorked; JOB_PART (M:N) stores Quantity and UnitCostAtUse. TotalCost is stored because labour cost is not modelled elsewhere." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="2428" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-206" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="32" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="2474" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-207" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.15" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="2474" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-208" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="SUPPLIER_PART is the M:N relationship between SUPPLIER and PART with Price and LeadTimeDays (current values only, no history). Supplier phone and email are single-valued." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="2474" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-209" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="33" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2504" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-210" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.16" vertex="1">
+          <mxGeometry height="46" width="100" x="70" y="2504" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-211" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="PAYMENT belongs to RENTAL. Amount &amp;gt; 0; Method is Cash | Card | BankTransfer; TransactionRef is UNIQUE, NULL for cash and required for card/bank. Payment types assumed: Deposit | Final | Damage | LateFee | Fine." vertex="1">
+          <mxGeometry height="46" width="1120" x="170" y="2504" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-212" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="34" vertex="1">
+          <mxGeometry height="30" width="50" x="20" y="2550" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-213" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.16 / 8" vertex="1">
+          <mxGeometry height="30" width="100" x="70" y="2550" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-214" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="The monthly corporate invoice is not modelled as an entity because the SRS gives no attributes for it (see question 32 and contradiction 5)." vertex="1">
+          <mxGeometry height="30" width="1120" x="170" y="2550" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-215" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#2F5597;" value="List 3 — Contradictions (two parts of the SRS that disagree)" vertex="1">
+          <mxGeometry height="28" width="1270" x="20" y="2604" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-216" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="#" vertex="1">
+          <mxGeometry height="28" width="50" x="20" y="2638" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-217" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="Section A says" vertex="1">
+          <mxGeometry height="28" width="410" x="70" y="2638" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-218" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="Section B says" vertex="1">
+          <mxGeometry height="28" width="410" x="480" y="2638" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-219" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;fillColor=#1E2A47;fontColor=#FFFFFF;strokeColor=#1E2A47;" value="How I handled it" vertex="1">
+          <mxGeometry height="28" width="400" x="890" y="2638" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-220" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="1" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2666" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-221" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.12: “two employees must be recorded on every rental: the agent who handed over, and the agent who received it back.”" vertex="1">
+          <mxGeometry height="46" width="410" x="70" y="2666" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-222" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.12 (same paragraph): “The second one is obviously not known until the car is returned.”" vertex="1">
+          <mxGeometry height="46" width="410" x="480" y="2666" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-223" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="HandoverAgent is NOT NULL; ReceivedByAgent is NULL until return." vertex="1">
+          <mxGeometry height="46" width="400" x="890" y="2666" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-224" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="2" vertex="1">
+          <mxGeometry height="62" width="50" x="20" y="2712" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-225" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.1: the branch code “appears on every contract”. 7.8: Rana’s team negotiates “contracts” with corporate clients." vertex="1">
+          <mxGeometry height="62" width="410" x="70" y="2712" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-226" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.12: “The rental agreement is the core document of the business.” O-7: “fully digital contracts”." vertex="1">
+          <mxGeometry height="62" width="410" x="480" y="2712" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-227" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="The word “contract” has two meanings. In 7.1 / O-7 it means the rental agreement (RENTAL); in 7.8 it means the corporate discount agreement (CORPORATE_DISCOUNT)." vertex="1">
+          <mxGeometry height="62" width="400" x="890" y="2712" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-228" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="3" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2774" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-229" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.3: “Pricing is set per category as a daily rate.”" vertex="1">
+          <mxGeometry height="46" width="410" x="70" y="2774" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-230" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.3 COO note: “Some of our luxury cars … don’t follow the category price. They have their own price.”" vertex="1">
+          <mxGeometry height="46" width="410" x="480" y="2774" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-231" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Category rate is the default; an optional VEHICLE_RATE overrides it for specific vehicles." vertex="1">
+          <mxGeometry height="46" width="400" x="890" y="2774" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-232" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="4" vertex="1">
+          <mxGeometry height="62" width="50" x="20" y="2820" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-233" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.7: authorized drivers “are only known through their company”, and if the account is closed the list “has no meaning anymore”." vertex="1">
+          <mxGeometry height="62" width="410" x="70" y="2820" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-234" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="8 (Rana Adel): “Some corporate drivers are also individual customers with us.”" vertex="1">
+          <mxGeometry height="62" width="410" x="480" y="2820" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-235" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="AUTHORIZED_DRIVER is a weak entity of CORPORATE. No FK to INDIVIDUAL is stored; the same person simply appears twice (question 19)." vertex="1">
+          <mxGeometry height="62" width="400" x="890" y="2820" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-236" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="5" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2882" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-237" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.16: “A rental may have several payments” (payments belong to a rental)." vertex="1">
+          <mxGeometry height="46" width="410" x="70" y="2882" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-238" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.16 Finance note and Section 4: corporate clients don’t pay per rental; they get one invoice at the end of each month." vertex="1">
+          <mxGeometry height="46" width="410" x="480" y="2882" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-239" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Payments keep a RentalNo FK. The monthly invoice is left out of the ERD because the SRS gives no data for it (question 32)." vertex="1">
+          <mxGeometry height="46" width="400" x="890" y="2882" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-240" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="6" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="2928" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-241" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.11: a reservation is marked No-Show “if the customer never arrived”." vertex="1">
+          <mxGeometry height="46" width="410" x="70" y="2928" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-242" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="12 (Glossary): No-Show is “a confirmed reservation where the customer never arrived”." vertex="1">
+          <mxGeometry height="46" width="410" x="480" y="2928" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-243" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="Assumed No-Show is allowed only from Confirmed status (application rule, see Part D)." vertex="1">
+          <mxGeometry height="46" width="400" x="890" y="2928" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-244" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7" vertex="1">
+          <mxGeometry height="62" width="50" x="20" y="2974" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-245" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="5 (O-1): “Know where every vehicle is, at all times” with 100% location accuracy." vertex="1">
+          <mxGeometry height="62" width="410" x="70" y="2974" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-246" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="10: “Real-time GPS tracking dashboard” is out of scope (only device registration). 7.5 stores only the device, 7.6 only transfers." vertex="1">
+          <mxGeometry height="62" width="410" x="480" y="2974" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-247" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="Location is derived only from home branch + transfer history; no GPS positions are stored." vertex="1">
+          <mxGeometry height="62" width="400" x="890" y="2974" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-248" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="8" vertex="1">
+          <mxGeometry height="62" width="50" x="20" y="3036" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-249" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.1: a manager “runs only one branch at a time” and a branch is never without a manager." vertex="1">
+          <mxGeometry height="62" width="410" x="70" y="3036" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-250" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="7.1: if a manager resigns, “the regional director temporarily takes their place” (and may be covering several branches)." vertex="1">
+          <mxGeometry height="62" width="410" x="480" y="3036" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-251" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#F4F6FB;strokeColor=#999999;" value="The acting director is stored as the manager of the branch with a new ManagerSince date. If he/she covers several branches, UNIQUE on the manager column would block it (question 1)." vertex="1">
+          <mxGeometry height="62" width="400" x="890" y="3036" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-252" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="9" vertex="1">
+          <mxGeometry height="46" width="50" x="20" y="3098" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-253" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.15: the job card has a “total cost”." vertex="1">
+          <mxGeometry height="46" width="410" x="70" y="3098" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-254" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="7.15: the job card also lists parts with “the unit cost at the time” (so cost can be computed)." vertex="1">
+          <mxGeometry height="46" width="410" x="480" y="3098" as="geometry" />
+        </mxCell>
+        <mxCell id="tGBk1zRZp2FDEEMPuVa_-255" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;spacingRight=4;fontSize=12;fillColor=#FFFFFF;strokeColor=#999999;" value="TotalCost is stored (parts + labour) because labour cost has no other source; it is not treated as a derived attribute." vertex="1">
+          <mxGeometry height="46" width="400" x="890" y="3098" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="eWjV3bSKlOkG1R26Didj" name="Page-34">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
       </root>
     </mxGraphModel>
   </diagram>
